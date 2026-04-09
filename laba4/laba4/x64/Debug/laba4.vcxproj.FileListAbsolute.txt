@@ -1,0 +1,3 @@
+D:\2M інформатика\Лабораторні\laba4\laba4\x64\Debug\laba4.vcxproj.AssemblyReference.cache
+D:\2M інформатика\Лабораторні\laba4\laba4\x64\Debug\laba4.MyForm.resources
+D:\2M інформатика\Лабораторні\laba4\laba4\x64\Debug\laba4.vcxproj.GenerateResource.cache
